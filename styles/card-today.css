@@ -1,0 +1,32 @@
+.grid{
+    background-color: var(--clr--color2);
+    height: 250px;
+    border-radius: 20px;
+  }
+.title{
+    padding: 82px 50px 50px 50px;
+}
+.location-title{
+    font-size: 30px;
+    padding-bottom: 10px;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    color: white;
+}
+.date-title{
+    color: rgb(197, 194, 194);
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    
+}
+.first-card-icon{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 750px;
+    top: 190px;
+}
+.first-card-forecast-summary{
+    display: flex;
+    justify-content: space-between;
+}

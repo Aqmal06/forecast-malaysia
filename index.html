@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Malaysia Weather Forecast API App</title>
+  <link rel="stylesheet" href="styles/search-button.css">
+  <link rel="stylesheet" href="styles/card-today.css">
+  <link rel="stylesheet" href="styles/card-today-summary.css">
+  <link rel="stylesheet" href="styles/card-forecast.css">
+</head>
+<body>
+
+  <section class="container">
+
+    <div class="main-content">
+
+      <div class="controls">
+        <input type="text" placeholder="Search for a cities..." class="search-input js-search-input">
+        <button class="search-btn js-search-btn">Search</button>
+      </div>
+
+      <div class="grid js-grid"></div>
+      <div class="summary-grid js-summary-grid"></div>
+    </div>
+
+    <div class="side-content">
+      <div class="summary-content js-summary-content"></div>
+    </div>
+
+  </section>
+
+  <script src="script/main.js" type="module"></script>
+</body>
+
+<style>
+:root{
+  --clr--mainbcg:#13172e;
+  --clr--color1:#3f466b;
+  --clr--color2:#1d243e;
+  --clr--color3:#39436d;
+}
+body{
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+.container{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--clr--mainbcg);
+  padding-left: 170px;
+  padding-top: 30px;
+  height: 700px;
+}
+</style>
+</html>

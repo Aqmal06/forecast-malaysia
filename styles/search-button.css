@@ -1,0 +1,32 @@
+  .controls{
+    padding: 30px 150px;
+    display: flex;
+
+  }
+  .search-input{
+
+    height: 30px;
+    margin-right: 10px;
+    border-radius: 6px;
+    border: none;
+    padding-left: 10px;
+    padding-right: 160px;
+    background-color: var(--clr--color1);
+    color: rgb(197, 194, 194);
+    font-family: "Roboto", sans-serif;
+    
+  }
+  .search-input:focus{
+    outline: none;
+  }
+  .search-input::placeholder{
+    color: rgb(197, 194, 194)
+  }
+  .search-btn{
+    border-radius: 6px;
+    border: none;
+    background-color: rgb(98, 89, 204);
+    color: white;
+    cursor: pointer;
+    padding: 0px 20px 0px 20px;
+  }

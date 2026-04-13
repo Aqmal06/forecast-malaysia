@@ -1,0 +1,27 @@
+
+.inner-third-card-icon{
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+}
+.summary-content{
+    background-color: var(--clr--color2);
+
+    border-radius: 20px;
+    margin: 40px 20px;
+    min-height: 500px;
+    width: 320px;
+    padding-top: 10px;
+}
+.day-display{
+    color: white;
+}
+.third-card-forecast-summary{
+    display: flex;
+    padding: 14px 20px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--clr--color3);
+    border-radius: 12px;
+    margin: 10px 10px 10px 10px;
+}
